@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1d3a">
+  <title>TechZone | Admin Dashboard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f6fb;
+      color: #172033;
+    }
+    header {
+      background: #0b1d3a;
+      color: white;
+      padding: 22px 6%;
+    }
+    header h1 { margin: 0; font-size: 25px; }
+    header p { margin: 7px 0 0; color: #cbd5e1; }
+    main {
+      width: min(1100px, 92%);
+      margin: 35px auto;
+    }
+    #adminApp {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 5px 25px #0b1d3a12;
+      min-height: 180px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TechZone Admin</h1>
+    <p>Manage customer order requests</p>
+  </header>
+  <main>
+    <div id="adminApp">Loading admin dashboard...</div>
+  </main>
+  <script type="module" src="/src/admin/dashboard.js"></script>
+</body>
+</html>

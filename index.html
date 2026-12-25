@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1d3a">
+  <meta name="description" content="Shop electronics at TechZone. Prices are shown in Jordanian dinar after they are checked against a public source.">
+  <title>TechZone — Gear up for what’s next</title>
+</head>
+<body>
+  <div class="announcement"><strong>Prices in JOD</strong> <span aria-hidden="true">·</span> No payment is taken on this site</div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home" aria-label="TechZone home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7.5 12 4l7 3.5v9L12 20l-7-3.5z"/><path d="m5.2 7.6 6.8 3.5 6.8-3.5M12 11v8.5"/></svg></span>techzone</a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#products">Shop all</a><a href="#products" data-nav-category="smartphones">Smartphones</a><a href="#products" data-nav-category="laptops">Laptops</a><a href="#products" data-nav-category="audio">Audio</a><a href="#products" data-nav-category="wearables">Wearables</a></nav>
+      <div class="header-actions">
+        <label class="search-box"><span class="sr-only">Search products</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Search tech..." autocomplete="off"></label>
+        <button class="cart-trigger" id="openCart" type="button" aria-label="Open shopping cart, 0 items" aria-controls="cartDrawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-word">Cart</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-panel"><div class="hero-copy"><div class="eyebrow">The future, in your hands</div><h1 id="hero-title">Gear up for <span>what’s next.</span></h1><p>Thoughtfully chosen tech for the way you live, work, and play. Find your next favorite thing.</p><div class="hero-actions"><a class="primary-link" href="#products">Explore the collection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><span class="delivery-note">Listed prices are in JOD</span></div></div><div class="hero-stats"><strong>Curated for you</strong>Better tech. Better everyday.</div></div>
+    </section>
+    <section class="container" aria-label="Shopping benefits"><div class="perks">
+      <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg></span><div><strong>JOD prices</strong><span>Checked against a public source</span></div></div>
+      <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 11a8 8 0 1 1-2.3-5.6L20 8"/><path d="M20 3v5h-5"/></svg></span><div><strong>Source links</strong><span>Shown with every product</span></div></div>
+      <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Order requests</strong><span>No payment is taken here</span></div></div>
+      <div class="perk"><span class="perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-2v-6h4M4 13h4v6H6a2 2 0 0 1-2-2z"/></svg></span><div><strong>Store follow-up</strong><span>Delivery is confirmed with you</span></div></div>
+    </div></section>
+    <section class="container" id="products" aria-labelledby="products-heading">
+      <div class="section-head"><div><div class="section-kicker">The good stuff</div><h2 id="products-heading">Find your next favorite.</h2><p class="section-sub">Cited Jordanian dinar prices will appear here.</p></div><span class="sort-label">Showing <span id="resultCount">0</span> products</span></div>
+      <div class="filters" role="group" aria-label="Filter products by category"><button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All products</button><button type="button" class="filter-btn" data-filter="smartphones" aria-pressed="false">Smartphones</button><button type="button" class="filter-btn" data-filter="laptops" aria-pressed="false">Laptops</button><button type="button" class="filter-btn" data-filter="audio" aria-pressed="false">Headphones</button><button type="button" class="filter-btn" data-filter="wearables" aria-pressed="false">Smartwatches</button></div>
+      <div class="products" id="productGrid" aria-live="polite">
+        <div class="empty-state is-visible" id="emptyState"><strong>The catalog is being prepared.</strong><p>TechZone will list a product here only after its Jordanian dinar price is copied from a public source, with the source link and the date that price was checked.</p></div>
+      </div>
+      <div class="promo"><div><h3>A little help picking your next tech?</h3><p>Each product will include the page its price came from and the date that price was checked.</p></div><span class="promo-status">Contact details coming soon</span></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7.5 12 4l7 3.5v9L12 20l-7-3.5z"/><path d="m5.2 7.6 6.8 3.5 6.8-3.5M12 11v8.5"/></svg></span>techzone</a><div class="footer-copy">Thoughtfully chosen tech for better everyday.</div><div class="footer-links"><a href="#products">Shop</a><span>© 2026 TechZone</span></div></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="m5 12 4 4L19 6"/></svg></span><span id="toastMessage">Added to your cart</span></div>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true"><div class="drawer-head"><div class="drawer-title" id="cartTitle">Your cart <span id="drawerCount">(0 items)</span></div><button type="button" class="close-cart" id="closeCart" aria-label="Close shopping cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div><div class="cart-items" id="cartItems"></div><div class="drawer-bottom"><div class="shipping-note" id="shippingNote">Delivery is confirmed when the store contacts you.</div><div class="subtotal"><span>Subtotal</span><span id="subtotal">0.000 JOD</span></div><div class="tax-note">Taxes and delivery are confirmed with the store. This site does not take payment.</div><button type="button" class="checkout-btn" id="checkoutBtn" disabled>Continue to checkout</button></div></aside>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
