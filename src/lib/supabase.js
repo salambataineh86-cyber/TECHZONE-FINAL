@@ -52,7 +52,8 @@ export async function submitOrder(order) {
       location: order.location,
       notes: order.notes || null,
       items: order.items,
-      total_jod: order.totalJod
+      total_jod: order.totalJod,
+      payment_status: 'unpaid'
     });
 
   if (error) {
