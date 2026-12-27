@@ -235,7 +235,43 @@ export function mountCart({ cart, formatJod, onToast }) {
         render();
         formOverlay.remove();
         setDrawer(false);
-        onToast('Your order request was submitted successfully!');
+        const paymentOverlay = document.createElement('div');
+
+paymentOverlay.style.cssText = `
+  position:fixed;
+  inset:0;
+  z-index:10001;
+  background:rgba(0,0,0,0.7);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+`;
+
+paymentOverlay.innerHTML = `
+  <div style="background:white;color:#172033;padding:25px;border-radius:16px;width:100%;max-width:420px;text-align:center">
+    <h2>Order Submitted Successfully!</h2>
+    <p>Your order has been received.</p>
+    <h3>Wallet Payment</h3>
+    <p>Please contact the store administrator to receive the official wallet number.</p>
+    <p style="color:#dc2626;font-weight:bold">
+      Do not send any payment before receiving the official wallet number.
+    </p>
+    <button id="closePaymentInfo" style="width:100%;padding:12px;background:#1769aa;color:white;border:0;border-radius:8px;cursor:pointer">
+      Close
+    </button>
+  </div>
+`;
+
+document.body.append(paymentOverlay);
+
+document.getElementById('closePaymentInfo').addEventListener('click', () => {
+  paymentOverlay.remove();
+});
+
+paymentOverlay.addEventListener('click', (event) => {
+  if (event.target === paymentOverlay) paymentOverlay.remove();
+});
       } catch (error) {
         console.error(error);
         submitBtn.disabled = false;
